@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CubeMind AI — Research-Grade Analysis & Solving Dashboard</title>
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2338bdf8'/><text y='.9em' font-size='70' x='15'>🧊</text></svg>">
+</head>
+<body>
+  <div id="app-root">
+    <!-- Persistent Sidebar -->
+    <aside id="sidebar">
+      <div class="brand-section">
+        <div class="brand-logo">🧊</div>
+        <div class="brand-title">CubeMind AI</div>
+        <span class="brand-badge">v2.0</span>
+      </div>
+
+      <ul class="nav-menu">
+        <li class="nav-section-title">Core Platform</li>
+        <li>
+          <a class="nav-item active" data-target="overview">
+            <span class="nav-icon">📊</span>
+            <span>Overview</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="camera">
+            <span class="nav-icon">📷</span>
+            <span>Camera & Capture</span>
+            <span class="nav-badge badge-complete">6 Faces</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="vision">
+            <span class="nav-icon">👁️</span>
+            <span>Vision System</span>
+            <span class="nav-badge badge-complete">OpenCV</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="state">
+            <span class="nav-icon">🧱</span>
+            <span>Cube State</span>
+            <span class="nav-badge badge-complete">54 Stickers</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="validation">
+            <span class="nav-icon">🛡️</span>
+            <span>Validation</span>
+            <span class="nav-badge badge-complete">Strict</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="simulator">
+            <span class="nav-icon">🔄</span>
+            <span>Cube Simulator</span>
+            <span class="nav-badge badge-complete">3D Vector</span>
+          </a>
+        </li>
+
+        <li class="nav-section-title">Solver & Research</li>
+        <li>
+          <a class="nav-item" data-target="solver">
+            <span class="nav-icon">⚡</span>
+            <span>Solver Lab</span>
+            <span class="nav-badge badge-complete">IDA* / BFS</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="tests">
+            <span class="nav-icon">🧪</span>
+            <span>Verification & Tests</span>
+            <span class="nav-badge badge-complete">30 Suites</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="benchmark">
+            <span class="nav-icon">📈</span>
+            <span>Benchmark Lab</span>
+            <span class="nav-badge badge-complete">06.18</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="aiml">
+            <span class="nav-icon">🧠</span>
+            <span>AI/ML Research</span>
+            <span class="nav-badge badge-planned">Planned</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="visualization">
+            <span class="nav-icon">🎨</span>
+            <span>Visualization & Tutor</span>
+            <span class="nav-badge badge-partial">2D Net</span>
+          </a>
+        </li>
+
+        <li class="nav-section-title">System</li>
+        <li>
+          <a class="nav-item" data-target="architecture">
+            <span class="nav-icon">🗺️</span>
+            <span>System Architecture</span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-target="settings">
+            <span class="nav-icon">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <span>Stage 06.18 Baseline</span>
+        <span class="stage-dot" title="System Operational"></span>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div id="main-wrapper">
+      <!-- Top Navigation Bar -->
+      <header id="topbar">
+        <div class="topbar-left">
+          <div class="breadcrumb">
+            <span>CubeMind AI</span>
+            <span>/</span>
+            <span class="current" id="topbar-breadcrumb-current">Overview</span>
+          </div>
+          <div class="stage-pill">
+            <span class="stage-dot"></span> Stage 06.18 Verified Baseline
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button class="btn-icon" id="btn-theme-toggle" title="Toggle Theme (Dark / Light)">☀️</button>
+          <button class="btn-icon" id="btn-refresh" title="Reload Active View Data">🔄</button>
+        </div>
+      </header>
+
+      <!-- Dynamic Content Viewport -->
+      <main id="content">
+        <!-- Rendered by JavaScript Router -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Global Toast Notification Container -->
+  <div id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="/static/js/cube_net.js"></script>
+  <script src="/static/js/views/overview.js"></script>
+  <script src="/static/js/views/camera.js"></script>
+  <script src="/static/js/views/vision.js"></script>
+  <script src="/static/js/views/state.js"></script>
+  <script src="/static/js/views/validation.js"></script>
+  <script src="/static/js/views/simulator.js"></script>
+  <script src="/static/js/views/solver.js"></script>
+  <script src="/static/js/views/tests.js"></script>
+  <script src="/static/js/views/benchmark.js"></script>
+  <script src="/static/js/views/aiml.js"></script>
+  <script src="/static/js/views/visualization.js"></script>
+  <script src="/static/js/views/architecture.js"></script>
+  <script src="/static/js/views/settings.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
