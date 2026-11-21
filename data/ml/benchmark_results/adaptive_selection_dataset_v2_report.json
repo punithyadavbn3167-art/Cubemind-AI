@@ -1,0 +1,48 @@
+{
+    "project": "CubeMind AI",
+    "experiment": "Adaptive solver selection - feature set V2",
+    "original_features": 21,
+    "additional_features": 5,
+    "total_features": 9,
+    "samples": 60,
+    "new_features": [
+        "misplaced_corners",
+        "misplaced_edges",
+        "corner_lower_bound",
+        "edge_lower_bound",
+        "corner_edge_ratio"
+    ],
+    "state_reconstruction_verified": true,
+    "original_dataset_preserved": true,
+    "class_distribution": {
+        "batch_faster": 28,
+        "batch_slower_or_equal": 32
+    },
+    "feature_ranges": {
+        "misplaced_corners": {
+            "minimum": 4.0,
+            "maximum": 8.0,
+            "mean": 7.133333333333334
+        },
+        "misplaced_edges": {
+            "minimum": 4.0,
+            "maximum": 12.0,
+            "mean": 10.2
+        },
+        "corner_lower_bound": {
+            "minimum": 1.0,
+            "maximum": 2.0,
+            "mean": 1.9833333333333334
+        },
+        "edge_lower_bound": {
+            "minimum": 1.0,
+            "maximum": 3.0,
+            "mean": 2.9
+        },
+        "corner_edge_ratio": {
+            "minimum": 0.5,
+            "maximum": 1.0,
+            "mean": 0.7087289562289563
+        }
+    }
+}

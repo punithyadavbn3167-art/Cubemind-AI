@@ -1,0 +1,61 @@
+seed,test_id,scramble,solver,solved,verified,solution,solution_length,nodes,time_seconds,ml_predictions,inference_calls
+2026,1,L' B' D,classical_ida_star,True,True,D' B L,3,32,0.013472200000251178,0,0
+2026,1,L' B' D,single_hybrid_ida_star,True,True,D' B L,3,4,0.10067909999997937,49,49
+2026,1,L' B' D,batch_hybrid_ida_star,True,True,D' B L,3,4,0.031460400000469235,49,3
+2026,2,B2 F' B2 F2,classical_ida_star,True,True,F',1,15,0.005587099999502243,0,0
+2026,2,B2 F' B2 F2,single_hybrid_ida_star,True,True,F',1,2,0.030912500000340515,18,18
+2026,2,B2 F' B2 F2,batch_hybrid_ida_star,True,True,F',1,2,0.008684799999173265,18,1
+2026,3,U D L D,classical_ida_star,True,True,D' L' U' D',4,409,0.1467235999998593,0,0
+2026,3,U D L D,single_hybrid_ida_star,True,True,D' L' D' U',4,60,0.1336206999994829,93,93
+2026,3,U D L D,batch_hybrid_ida_star,True,True,D' L' D' U',4,60,0.06425219999982801,93,6
+2026,4,U B L' R F R2,classical_ida_star,True,True,R2 F' R' L B' U',6,6936,2.5195960999999443,0,0
+2026,4,U B L' R F R2,single_hybrid_ida_star,True,True,R2 F' L R' B' U',6,6010,6.37124859999949,3122,3122
+2026,4,U B L' R F R2,batch_hybrid_ida_star,True,True,R2 F' L R' B' U',6,6010,3.36507150000034,3122,219
+2026,5,L2 F B' U2 L',classical_ida_star,True,True,L U2 F' B L2,5,5842,2.230196100000285,0,0
+2026,5,L2 F B' U2 L',single_hybrid_ida_star,True,True,L U2 F' B L2,5,3496,3.0038899999999558,1059,1059
+2026,5,L2 F B' U2 L',batch_hybrid_ida_star,True,True,L U2 F' B L2,5,3496,1.6388213999998698,1059,78
+2026,6,B2 L F2,classical_ida_star,True,True,F2 L' B2,3,45,0.015950400000292575,0,0
+2026,6,B2 L F2,single_hybrid_ida_star,True,True,F2 L' B2,3,4,0.06930049999937182,49,49
+2026,6,B2 L F2,batch_hybrid_ida_star,True,True,F2 L' B2,3,4,0.024414900000010675,49,3
+2026,7,L U L2 F2,classical_ida_star,True,True,F2 L2 U' L',4,131,0.04336830000011105,0,0
+2026,7,L U L2 F2,single_hybrid_ida_star,True,True,F2 L2 U' L',4,5,0.09430759999941074,64,64
+2026,7,L U L2 F2,batch_hybrid_ida_star,True,True,F2 L2 U' L',4,5,0.03300259999923583,64,4
+2026,8,U2 F B2 D F' B',classical_ida_star,True,True,F B D' F' B2 U2,6,29856,7.946459300000242,0,0
+2026,8,U2 F B2 D F' B',single_hybrid_ida_star,True,True,F B D' B2 F' U2,6,3235,1.9090786999995544,1739,1739
+2026,8,U2 F B2 D F' B',batch_hybrid_ida_star,True,True,F B D' B2 F' U2,6,3235,1.2987995999992563,1739,121
+2026,9,B F B' R2 F' B U,classical_ida_star,True,True,U' F B' R2 F',5,8969,2.360500000000684,0,0
+2026,9,B F B' R2 F' B U,single_hybrid_ida_star,True,True,U' F B' R2 F',5,3505,1.4024739000005866,801,801
+2026,9,B F B' R2 F' B U,batch_hybrid_ida_star,True,True,U' F B' R2 F',5,3505,1.264607199999773,801,59
+2026,10,R' D' U' B' D F' B,classical_ida_star,True,True,F B' D' B U D R,7,439593,357.3198755000003,0,0
+2026,10,R' D' U' B' D F' B,single_hybrid_ida_star,True,True,F B' D' B U D R,7,40395,54.426184699999794,17910,17910
+2026,10,R' D' U' B' D F' B,batch_hybrid_ida_star,True,True,F B' D' B U D R,7,40395,26.058727099999487,17910,1257
+2026,11,B R' D F2,classical_ida_star,True,True,F2 D' R B',4,81,0.04589810000015859,0,0
+2026,11,B R' D F2,single_hybrid_ida_star,True,True,F2 D' R B',4,5,0.11782620000030875,64,64
+2026,11,B R' D F2,batch_hybrid_ida_star,True,True,F2 D' R B',4,5,0.048786199999995006,64,4
+2026,12,B2 R2 B2 F L B2,classical_ida_star,True,True,B2 L' F' B2 R2 B2,6,53983,26.93520290000015,0,0
+2026,12,B2 R2 B2 F L B2,single_hybrid_ida_star,True,True,B2 L' F' B2 R2 B2,6,3605,4.262574999999742,1792,1792
+2026,12,B2 R2 B2 F L B2,batch_hybrid_ida_star,True,True,B2 L' F' B2 R2 B2,6,3605,2.424553300000298,1792,127
+2026,13,B F R L R2 U D',classical_ida_star,True,True,U' D R L' F' B',6,26342,13.232260400000087,0,0
+2026,13,B F R L R2 U D',single_hybrid_ida_star,True,True,D U' L' R F' B',6,12493,11.684999099999914,3843,3843
+2026,13,B F R L R2 U D',batch_hybrid_ida_star,True,True,D U' L' R F' B',6,12493,5.60340400000041,3843,283
+2026,14,F2 B' L2 R B F2 B',classical_ida_star,True,True,F2 R' L2 F2 B,5,1676,0.6281945000000633,0,0
+2026,14,F2 B' L2 R B F2 B',single_hybrid_ida_star,True,True,F2 L2 R' B F2,5,541,0.7288168000004589,395,395
+2026,14,F2 B' L2 R B F2 B',batch_hybrid_ida_star,True,True,F2 L2 R' B F2,5,541,0.3138997999994899,395,27
+2026,15,F' B2 U' L F2 D,classical_ida_star,True,True,D' F2 L' U F B2,6,8229,3.1165758999995887,0,0
+2026,15,F' B2 U' L F2 D,single_hybrid_ida_star,True,True,D' F2 L' U F B2,6,6489,6.233113700000104,3101,3101
+2026,15,F' B2 U' L F2 D,batch_hybrid_ida_star,True,True,D' F2 L' U F B2,6,6489,3.1194408999999723,3101,218
+2026,16,B' R2 F2 D2 F' B,classical_ida_star,True,True,B2 D2 B2 R2 F',5,5089,1.8468447999994169,0,0
+2026,16,B' R2 F2 D2 F' B,single_hybrid_ida_star,True,True,B2 D2 B2 R2 F',5,1777,2.008699500000148,1134,1134
+2026,16,B' R2 F2 D2 F' B,batch_hybrid_ida_star,True,True,B2 D2 B2 R2 F',5,1777,0.9266929000004893,1134,80
+2026,17,R2 B L2,classical_ida_star,True,True,L2 B' R2,3,75,0.03022899999996298,0,0
+2026,17,R2 B L2,single_hybrid_ida_star,True,True,L2 B' R2,3,4,0.07824789999995119,49,49
+2026,17,R2 B L2,batch_hybrid_ida_star,True,True,L2 B' R2,3,4,0.02822439999999915,49,3
+2026,18,R F' D',classical_ida_star,True,True,D F R',3,26,0.00939470000048459,0,0
+2026,18,R F' D',single_hybrid_ida_star,True,True,D F R',3,4,0.08410669999921083,49,49
+2026,18,R F' D',batch_hybrid_ida_star,True,True,D F R',3,4,0.027035599999180704,49,3
+2026,19,U F2 B2 U2 R D,classical_ida_star,True,True,D' R' U2 F2 B2 U',6,16746,5.985765700000229,0,0
+2026,19,U F2 B2 U2 R D,single_hybrid_ida_star,True,True,D' R' U2 B2 F2 U',6,13006,11.505376500000239,6226,6226
+2026,19,U F2 B2 U2 R D,batch_hybrid_ida_star,True,True,D' R' U2 B2 F2 U',6,13006,7.296698499999366,6226,444
+2026,20,U' B2 R2 L2 D' U L',classical_ida_star,True,True,L U' D R2 L2 B2 U,7,614508,202.03313720000006,0,0
+2026,20,U' B2 R2 L2 D' U L',single_hybrid_ida_star,True,True,L U' D R2 L2 B2 U,7,194042,82.7370961000006,40423,40423
+2026,20,U' B2 R2 L2 D' U L',batch_hybrid_ida_star,True,True,L U' D R2 L2 B2 U,7,194042,68.97981029999937,40423,2913

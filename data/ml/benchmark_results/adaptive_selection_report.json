@@ -1,0 +1,31 @@
+{
+    "project": "CubeMind AI",
+    "experiment": "Adaptive solver selection dataset",
+    "total_cases": 60,
+    "batch_faster_cases": 28,
+    "batch_slower_or_equal_cases": 32,
+    "feature_names": [
+        "seed",
+        "test_id",
+        "scramble",
+        "state",
+        "misplaced_stickers",
+        "correct_stickers",
+        "front_misplaced",
+        "right_misplaced",
+        "back_misplaced",
+        "left_misplaced",
+        "up_misplaced",
+        "down_misplaced",
+        "max_face_misplaced",
+        "mean_face_misplaced",
+        "std_face_misplaced",
+        "classical_nodes",
+        "batch_nodes",
+        "classical_time",
+        "batch_time",
+        "batch_faster",
+        "batch_runtime_reduction_percent"
+    ],
+    "output_csv": "C:\\Users\\punith\\OneDrive\\Desktop\\hand\\cubemindai\\data\\ml\\benchmark_results\\adaptive_selection_dataset.csv"
+}

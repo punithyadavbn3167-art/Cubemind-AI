@@ -1,0 +1,87 @@
+{
+    "evaluation_samples": 20,
+    "actual_distance_range": [
+        4,
+        6
+    ],
+    "models": {
+        "random_forest": {
+            "mae": 2.2,
+            "rmse": 2.345207879911715,
+            "r2": -7.333333333333334,
+            "rounded_accuracy": 0.0,
+            "underestimated": 20,
+            "prediction_min": 3.0,
+            "prediction_max": 3.0,
+            "per_distance": {
+                "4": {
+                    "samples": 5,
+                    "mae": 1.0,
+                    "rounded_accuracy": 0.0
+                },
+                "5": {
+                    "samples": 6,
+                    "mae": 2.0,
+                    "rounded_accuracy": 0.0
+                },
+                "6": {
+                    "samples": 9,
+                    "mae": 3.0,
+                    "rounded_accuracy": 0.0
+                }
+            }
+        },
+        "gradient_boosting": {
+            "mae": 2.2013431856923833,
+            "rmse": 2.346467945912386,
+            "r2": -7.342290638173168,
+            "rounded_accuracy": 0.0,
+            "underestimated": 20,
+            "prediction_min": 2.998656814307617,
+            "prediction_max": 2.998656814307617,
+            "per_distance": {
+                "4": {
+                    "samples": 5,
+                    "mae": 1.0013431856923831,
+                    "rounded_accuracy": 0.0
+                },
+                "5": {
+                    "samples": 6,
+                    "mae": 2.001343185692383,
+                    "rounded_accuracy": 0.0
+                },
+                "6": {
+                    "samples": 9,
+                    "mae": 3.001343185692383,
+                    "rounded_accuracy": 0.0
+                }
+            }
+        },
+        "mlp": {
+            "mae": 1.3057039618492126,
+            "rmse": 1.4994789916882765,
+            "r2": -2.4067231007795304,
+            "rounded_accuracy": 0.15,
+            "underestimated": 20,
+            "prediction_min": 2.7639012336730957,
+            "prediction_max": 5.1173577308654785,
+            "per_distance": {
+                "4": {
+                    "samples": 5,
+                    "mae": 0.5513193607330322,
+                    "rounded_accuracy": 0.4
+                },
+                "5": {
+                    "samples": 6,
+                    "mae": 1.1409973700841267,
+                    "rounded_accuracy": 0.16666666666666666
+                },
+                "6": {
+                    "samples": 9,
+                    "mae": 1.8346109125349257,
+                    "rounded_accuracy": 0.0
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,5 @@
+Group,States,ClassicalMeanSuccess,HybridMeanSuccess,MeanDifference,HybridStateWins,ClassicalStateWins,Ties
+A,100,1.0,1.0,0.0,0,0,100
+B,100,0.86,0.96,0.1,11,1,88
+C,100,0.14666666666666667,0.16333333333333333,0.016666666666666666,6,4,90
+D,100,0.04,0.05,0.01,1,0,99

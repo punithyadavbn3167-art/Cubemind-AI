@@ -1,0 +1,46 @@
+{
+    "project": "CubeMind AI",
+    "analysis": "Stratified performance by classical search effort",
+    "total_cases": 60,
+    "groups": {
+        "easy": {
+            "difficulty": "easy",
+            "cases": 27,
+            "classical_total_time": 0.7946763999998439,
+            "single_total_time": 2.327032299997427,
+            "batch_total_time": 0.8735758999982863,
+            "classical_mean_time": 0.029432459259253477,
+            "batch_mean_time": 0.032354662962899496,
+            "batch_faster_cases": 6,
+            "batch_slower_cases": 21,
+            "aggregate_node_reduction_percent": 88.46872082166199,
+            "aggregate_runtime_reduction_percent": -9.928506747961558
+        },
+        "medium": {
+            "difficulty": "medium",
+            "cases": 14,
+            "classical_total_time": 19.42666270000018,
+            "single_total_time": 32.35164219999979,
+            "batch_total_time": 18.53290869999819,
+            "classical_mean_time": 1.3876187642857272,
+            "batch_mean_time": 1.3237791928570135,
+            "batch_faster_cases": 9,
+            "batch_slower_cases": 5,
+            "aggregate_node_reduction_percent": 30.379335692428672,
+            "aggregate_runtime_reduction_percent": 4.6006563958202795
+        },
+        "hard": {
+            "difficulty": "hard",
+            "cases": 19,
+            "classical_total_time": 1660.6744460000014,
+            "single_total_time": 796.2761675999996,
+            "batch_total_time": 556.995151099999,
+            "classical_mean_time": 87.40391821052638,
+            "batch_mean_time": 29.315534268421,
+            "batch_faster_cases": 13,
+            "batch_slower_cases": 6,
+            "aggregate_node_reduction_percent": 47.353391921348276,
+            "aggregate_runtime_reduction_percent": 66.45970241538849
+        }
+    }
+}

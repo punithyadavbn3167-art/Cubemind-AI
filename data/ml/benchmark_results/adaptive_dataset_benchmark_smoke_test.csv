@@ -1,0 +1,5 @@
+sample_id,group,scramble_length,scramble,state,repetition,solver,status,solved,verified,solution,solution_length,nodes,time_seconds,wall_time_seconds,ml_predictions,inference_batches,error
+1,A,3,U R' L',DRUDFUDFUBRRBRRBRRDLUDBUDBUFLLFLLFLLRUBFUBFULBDRBDFLDF,1,batch_hybrid_ida_star,verified_solved,True,True,R L U',3,4,0.11428070004330948,0.11479200003668666,48,3,
+1,A,3,U R' L',DRUDFUDFUBRRBRRBRRDLUDBUDBUFLLFLLFLLRUBFUBFULBDRBDFLDF,1,classical_ida_star,verified_solved,True,True,R L U',3,20,0.008769699954427779,0.009344899968709797,0,0,
+2,A,4,R L2 F2 U',LLRDFBDFBDFBLRRLRRLRRUBFUBFUBFLLRLLRFFUUUDDDBFUDUDBUDB,1,classical_ida_star,verified_solved,True,True,U F2 R' L2,4,37,0.024006699968595058,0.02454150002449751,0,0,
+2,A,4,R L2 F2 U',LLRDFBDFBDFBLRRLRRLRRUBFUBFUBFLLRLLRFFUUUDDDBFUDUDBUDB,1,batch_hybrid_ida_star,verified_solved,True,True,U F2 L2 R',4,5,0.04998170002363622,0.05063270003302023,64,4,

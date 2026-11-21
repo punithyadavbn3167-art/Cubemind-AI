@@ -1,0 +1,104 @@
+{
+    "dataset_samples": 3502,
+    "input_features": 335,
+    "split": {
+        "training": 2451,
+        "validation": 525,
+        "testing": 526,
+        "random_seed": 42
+    },
+    "models": {
+        "mean_baseline": {
+            "mae": 0.14709828794002533,
+            "rmse": 0.2819329156395078,
+            "r2": -0.00013244152069091797,
+            "rounded_accuracy": 0.9258555133079848,
+            "per_distance": {
+                "1": {
+                    "samples": 2,
+                    "mae": 1.9188086986541748,
+                    "rounded_accuracy": 0.0
+                },
+                "2": {
+                    "samples": 37,
+                    "mae": 0.9188085794448853,
+                    "rounded_accuracy": 0.0
+                },
+                "3": {
+                    "samples": 487,
+                    "mae": 0.0811912938952446,
+                    "rounded_accuracy": 1.0
+                }
+            }
+        },
+        "random_forest": {
+            "mae": 0.0003577313054499361,
+            "rmse": 0.006501860997742111,
+            "r2": 0.9994680860624602,
+            "rounded_accuracy": 1.0,
+            "per_distance": {
+                "1": {
+                    "samples": 2,
+                    "mae": 0.09408333333333319,
+                    "rounded_accuracy": 1.0
+                },
+                "2": {
+                    "samples": 37,
+                    "mae": 0.0,
+                    "rounded_accuracy": 1.0
+                },
+                "3": {
+                    "samples": 487,
+                    "mae": 0.0,
+                    "rounded_accuracy": 1.0
+                }
+            }
+        },
+        "gradient_boosting": {
+            "mae": 0.0032663526647914386,
+            "rmse": 0.006496002679525999,
+            "r2": 0.9994690441626917,
+            "rounded_accuracy": 1.0,
+            "per_distance": {
+                "1": {
+                    "samples": 2,
+                    "mae": 0.0337693436604769,
+                    "rounded_accuracy": 1.0
+                },
+                "2": {
+                    "samples": 37,
+                    "mae": 0.02150163876039679,
+                    "rounded_accuracy": 1.0
+                },
+                "3": {
+                    "samples": 487,
+                    "mae": 0.0017556512940958145,
+                    "rounded_accuracy": 1.0
+                }
+            }
+        },
+        "mlp": {
+            "mae": 0.16665174067020416,
+            "rmse": 0.21516594569204625,
+            "r2": 0.417477011680603,
+            "rounded_accuracy": 0.9790874524714829,
+            "per_distance": {
+                "1": {
+                    "samples": 2,
+                    "mae": 0.14816796779632568,
+                    "rounded_accuracy": 1.0
+                },
+                "2": {
+                    "samples": 37,
+                    "mae": 0.28721246123313904,
+                    "rounded_accuracy": 1.0
+                },
+                "3": {
+                    "samples": 487,
+                    "mae": 0.15756799280643463,
+                    "rounded_accuracy": 0.9774127310061602
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,147 @@
+{
+    "project": "CubeMind AI",
+    "analysis": "Neural inference overhead",
+    "total_records": 180,
+    "solver_results": {
+        "classical_ida_star": {
+            "tests": 60,
+            "total_nodes": 2795328,
+            "total_time_seconds": 1680.8957851000014,
+            "total_ml_predictions": 0,
+            "total_inference_calls": 0,
+            "mean_predictions_per_test": 0,
+            "mean_inference_calls_per_test": 0,
+            "predictions_per_inference_call": 0,
+            "seconds_per_1000_nodes": 0.6013232740844728
+        },
+        "single_hybrid_ida_star": {
+            "tests": 60,
+            "total_nodes": 1480694,
+            "total_time_seconds": 830.9548420999968,
+            "total_ml_predictions": 425160,
+            "total_inference_calls": 425160,
+            "mean_predictions_per_test": 7086,
+            "mean_inference_calls_per_test": 7086,
+            "predictions_per_inference_call": 1.0,
+            "seconds_per_1000_nodes": 0.561192820461214
+        },
+        "batch_hybrid_ida_star": {
+            "tests": 60,
+            "total_nodes": 1480694,
+            "total_time_seconds": 576.4016356999955,
+            "total_ml_predictions": 425160,
+            "total_inference_calls": 30319,
+            "mean_predictions_per_test": 7086,
+            "mean_inference_calls_per_test": 505.31666666666666,
+            "predictions_per_inference_call": 14.0228899370032,
+            "seconds_per_1000_nodes": 0.3892780248315962
+        }
+    },
+    "difficulty_results": {
+        "easy": {
+            "classical_ida_star": {
+                "tests": 27,
+                "total_nodes": 2142,
+                "total_time_seconds": 0.7946763999998439,
+                "total_ml_predictions": 0,
+                "total_inference_calls": 0,
+                "mean_predictions_per_test": 0,
+                "mean_inference_calls_per_test": 0,
+                "predictions_per_inference_call": 0,
+                "seconds_per_1000_nodes": 0.37099738562084217
+            },
+            "single_hybrid_ida_star": {
+                "tests": 27,
+                "total_nodes": 247,
+                "total_time_seconds": 2.327032299997427,
+                "total_ml_predictions": 1540,
+                "total_inference_calls": 1540,
+                "mean_predictions_per_test": 57.03703703703704,
+                "mean_inference_calls_per_test": 57.03703703703704,
+                "predictions_per_inference_call": 1.0,
+                "seconds_per_1000_nodes": 9.4211834007993
+            },
+            "batch_hybrid_ida_star": {
+                "tests": 27,
+                "total_nodes": 247,
+                "total_time_seconds": 0.8735758999982863,
+                "total_ml_predictions": 1540,
+                "total_inference_calls": 96,
+                "mean_predictions_per_test": 57.03703703703704,
+                "mean_inference_calls_per_test": 3.5555555555555554,
+                "predictions_per_inference_call": 16.041666666666668,
+                "seconds_per_1000_nodes": 3.5367445344060173
+            }
+        },
+        "medium": {
+            "classical_ida_star": {
+                "tests": 14,
+                "total_nodes": 58497,
+                "total_time_seconds": 19.42666270000018,
+                "total_ml_predictions": 0,
+                "total_inference_calls": 0,
+                "mean_predictions_per_test": 0,
+                "mean_inference_calls_per_test": 0,
+                "predictions_per_inference_call": 0,
+                "seconds_per_1000_nodes": 0.3320967348752958
+            },
+            "single_hybrid_ida_star": {
+                "tests": 14,
+                "total_nodes": 40726,
+                "total_time_seconds": 32.35164219999979,
+                "total_ml_predictions": 17754,
+                "total_inference_calls": 17754,
+                "mean_predictions_per_test": 1268.142857142857,
+                "mean_inference_calls_per_test": 1268.142857142857,
+                "predictions_per_inference_call": 1.0,
+                "seconds_per_1000_nodes": 0.7943731817512102
+            },
+            "batch_hybrid_ida_star": {
+                "tests": 14,
+                "total_nodes": 40726,
+                "total_time_seconds": 18.53290869999819,
+                "total_ml_predictions": 17754,
+                "total_inference_calls": 1258,
+                "mean_predictions_per_test": 1268.142857142857,
+                "mean_inference_calls_per_test": 89.85714285714286,
+                "predictions_per_inference_call": 14.112877583465819,
+                "seconds_per_1000_nodes": 0.4550633182732944
+            }
+        },
+        "hard": {
+            "classical_ida_star": {
+                "tests": 19,
+                "total_nodes": 2734689,
+                "total_time_seconds": 1660.6744460000014,
+                "total_ml_predictions": 0,
+                "total_inference_calls": 0,
+                "mean_predictions_per_test": 0,
+                "mean_inference_calls_per_test": 0,
+                "predictions_per_inference_call": 0,
+                "seconds_per_1000_nodes": 0.6072626342520123
+            },
+            "single_hybrid_ida_star": {
+                "tests": 19,
+                "total_nodes": 1439721,
+                "total_time_seconds": 796.2761675999996,
+                "total_ml_predictions": 405866,
+                "total_inference_calls": 405866,
+                "mean_predictions_per_test": 21361.36842105263,
+                "mean_inference_calls_per_test": 21361.36842105263,
+                "predictions_per_inference_call": 1.0,
+                "seconds_per_1000_nodes": 0.553076719447726
+            },
+            "batch_hybrid_ida_star": {
+                "tests": 19,
+                "total_nodes": 1439721,
+                "total_time_seconds": 556.995151099999,
+                "total_ml_predictions": 405866,
+                "total_inference_calls": 28965,
+                "mean_predictions_per_test": 21361.36842105263,
+                "mean_inference_calls_per_test": 1524.4736842105262,
+                "predictions_per_inference_call": 14.012290695667184,
+                "seconds_per_1000_nodes": 0.3868771457108697
+            }
+        }
+    }
+}

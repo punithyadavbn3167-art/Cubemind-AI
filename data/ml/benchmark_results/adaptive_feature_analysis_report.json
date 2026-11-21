@@ -1,0 +1,130 @@
+{
+    "project": "CubeMind AI",
+    "experiment": "Adaptive feature usefulness",
+    "samples": 60,
+    "correlations": {
+        "misplaced_stickers": {
+            "classical_time": 0.24894347075917264,
+            "batch_time": 0.06976904344490972,
+            "batch_runtime_reduction_percent": 0.21224493734376196
+        },
+        "correct_stickers": {
+            "classical_time": -0.24894347075917264,
+            "batch_time": -0.06976904344490974,
+            "batch_runtime_reduction_percent": -0.21224493734376196
+        },
+        "front_misplaced": {
+            "classical_time": 0.23774198429555582,
+            "batch_time": 0.07127888332696987,
+            "batch_runtime_reduction_percent": -0.050395822546536226
+        },
+        "right_misplaced": {
+            "classical_time": 0.07171928342726679,
+            "batch_time": -0.026191061794598992,
+            "batch_runtime_reduction_percent": 0.34337518166897063
+        },
+        "back_misplaced": {
+            "classical_time": 0.1973597707202067,
+            "batch_time": 0.056514027023659055,
+            "batch_runtime_reduction_percent": -0.03694208700975094
+        },
+        "left_misplaced": {
+            "classical_time": 0.2386249670048402,
+            "batch_time": -0.04111641899411902,
+            "batch_runtime_reduction_percent": 0.25308864746359744
+        },
+        "up_misplaced": {
+            "classical_time": 0.10128241719274832,
+            "batch_time": 0.08026764936126742,
+            "batch_runtime_reduction_percent": 0.14424628689509028
+        },
+        "down_misplaced": {
+            "classical_time": 0.0508465564747356,
+            "batch_time": 0.1130945619730329,
+            "batch_runtime_reduction_percent": 0.1155228747025883
+        },
+        "max_face_misplaced": {
+            "classical_time": 0.14615788135890162,
+            "batch_time": -0.1264414481954324,
+            "batch_runtime_reduction_percent": 0.2244331244787068
+        },
+        "mean_face_misplaced": {
+            "classical_time": 0.24894347075917267,
+            "batch_time": 0.06976904344490979,
+            "batch_runtime_reduction_percent": 0.21224493734376196
+        },
+        "std_face_misplaced": {
+            "classical_time": -0.13343087848843266,
+            "batch_time": -0.28271264972063703,
+            "batch_runtime_reduction_percent": -0.08289993724746822
+        }
+    },
+    "feature_statistics": {
+        "misplaced_stickers": {
+            "mean": 32.95,
+            "median": 33.5,
+            "minimum": 12.0,
+            "maximum": 44.0
+        },
+        "correct_stickers": {
+            "mean": 21.05,
+            "median": 20.5,
+            "minimum": 10.0,
+            "maximum": 42.0
+        },
+        "front_misplaced": {
+            "mean": 5.35,
+            "median": 6.0,
+            "minimum": 0.0,
+            "maximum": 8.0
+        },
+        "right_misplaced": {
+            "mean": 5.583333333333333,
+            "median": 6.0,
+            "minimum": 2.0,
+            "maximum": 8.0
+        },
+        "back_misplaced": {
+            "mean": 5.366666666666666,
+            "median": 6.0,
+            "minimum": 0.0,
+            "maximum": 8.0
+        },
+        "left_misplaced": {
+            "mean": 5.533333333333333,
+            "median": 5.5,
+            "minimum": 3.0,
+            "maximum": 8.0
+        },
+        "up_misplaced": {
+            "mean": 5.533333333333333,
+            "median": 5.5,
+            "minimum": 2.0,
+            "maximum": 8.0
+        },
+        "down_misplaced": {
+            "mean": 5.583333333333333,
+            "median": 6.0,
+            "minimum": 2.0,
+            "maximum": 8.0
+        },
+        "max_face_misplaced": {
+            "mean": 6.8,
+            "median": 7.0,
+            "minimum": 3.0,
+            "maximum": 8.0
+        },
+        "mean_face_misplaced": {
+            "mean": 5.491666666666666,
+            "median": 5.583333333333334,
+            "minimum": 2.0,
+            "maximum": 7.333333333333333
+        },
+        "std_face_misplaced": {
+            "mean": 1.1483806126850404,
+            "median": 1.1055415967851332,
+            "minimum": 0.37267799624996495,
+            "maximum": 2.034425935955617
+        }
+    }
+}

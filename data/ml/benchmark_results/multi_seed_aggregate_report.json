@@ -1,0 +1,143 @@
+{
+    "project": "CubeMind AI",
+    "experiment": "Multi-seed statistical ablation",
+    "timestamp": "2026-11-14T16:50:24.398899+05:30",
+    "configuration": {
+        "seeds": [
+            42,
+            123,
+            2026
+        ],
+        "tests_per_seed": 20,
+        "total_tests": 60,
+        "solver_runs": 180,
+        "max_depth": 10
+    },
+    "solver_statistics": {
+        "classical_ida_star": {
+            "verified_total": 60,
+            "tests_total": 60,
+            "total_nodes": {
+                "mean": 931776,
+                "median": 1218583,
+                "std_dev": 624473.4684428155
+            },
+            "average_nodes": {
+                "mean": 46588.8,
+                "median": 60929.15,
+                "std_dev": 31223.67342214077
+            },
+            "total_time": {
+                "mean": 560.2985950333338,
+                "median": 603.7961084999988,
+                "std_dev": 95.64591822235249
+            },
+            "average_time": {
+                "mean": 28.01492975166669,
+                "median": 30.18980542499994,
+                "std_dev": 4.782295911117624
+            },
+            "average_solution": {
+                "mean": 4.783333333333333,
+                "median": 4.75,
+                "std_dev": 0.05773502691896237
+            }
+        },
+        "single_hybrid_ida_star": {
+            "verified_total": 60,
+            "tests_total": 60,
+            "total_nodes": {
+                "mean": 493564.6666666667,
+                "median": 288682,
+                "std_dev": 523269.01699731214
+            },
+            "average_nodes": {
+                "mean": 24678.233333333334,
+                "median": 14434.1,
+                "std_dev": 26163.450849865603
+            },
+            "total_time": {
+                "mean": 276.9849473666656,
+                "median": 186.98255379999864,
+                "std_dev": 271.54577183233243
+            },
+            "average_time": {
+                "mean": 13.84924736833328,
+                "median": 9.349127689999932,
+                "std_dev": 13.577288591616622
+            },
+            "average_solution": {
+                "mean": 4.783333333333333,
+                "median": 4.75,
+                "std_dev": 0.05773502691896237
+            }
+        },
+        "batch_hybrid_ida_star": {
+            "verified_total": 60,
+            "tests_total": 60,
+            "total_nodes": {
+                "mean": 493564.6666666667,
+                "median": 288682,
+                "std_dev": 523269.01699731214
+            },
+            "average_nodes": {
+                "mean": 24678.233333333334,
+                "median": 14434.1,
+                "std_dev": 26163.450849865603
+            },
+            "total_time": {
+                "mean": 192.13387856666517,
+                "median": 122.55638759999601,
+                "std_dev": 193.08247832308527
+            },
+            "average_time": {
+                "mean": 9.606693928333259,
+                "median": 6.127819379999801,
+                "std_dev": 9.654123916154264
+            },
+            "average_solution": {
+                "mean": 4.783333333333333,
+                "median": 4.75,
+                "std_dev": 0.05773502691896237
+            }
+        }
+    },
+    "comparison_statistics": {
+        "single_vs_classical": {
+            "node_reduction_percent": {
+                "mean": 49.40392276257288,
+                "median": 51.84406348498985,
+                "std_dev": 28.205448716289645
+            },
+            "time_reduction_percent": {
+                "mean": 43.57727816689869,
+                "median": 70.15276438203156,
+                "std_dev": 63.76258701717177
+            }
+        },
+        "batch_vs_classical": {
+            "node_reduction_percent": {
+                "mean": 49.40392276257288,
+                "median": 51.84406348498985,
+                "std_dev": 28.205448716289645
+            },
+            "time_reduction_percent": {
+                "mean": 60.724006275253124,
+                "median": 80.4368412836162,
+                "std_dev": 45.272935622470875
+            }
+        },
+        "batch_vs_single": {
+            "node_reduction_percent": {
+                "mean": 0.0,
+                "median": 0.0,
+                "std_dev": 0.0
+            },
+            "time_reduction_percent": {
+                "mean": 31.22503891025492,
+                "median": 29.715663612382215,
+                "std_dev": 2.7998488493163505
+            }
+        }
+    }
+}

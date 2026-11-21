@@ -1,0 +1,22 @@
+{
+    "dataset": "C:\\Users\\punith\\OneDrive\\Desktop\\hand\\cubemindai\\data\\ml\\datasets\\exact_distance_dataset.csv",
+    "total_samples": 3502,
+    "input_features": 335,
+    "train_samples": 2801,
+    "test_samples": 701,
+    "target": "exact_bfs_distance",
+    "models": {
+        "random_forest": {
+            "mae": 0.002282453637660485,
+            "rmse": 0.060431165968039845,
+            "r2": 0.9669242111471542,
+            "model_path": "C:\\Users\\punith\\OneDrive\\Desktop\\hand\\cubemindai\\data\\ml\\models\\random_forest.joblib"
+        },
+        "gradient_boosting": {
+            "mae": 0.004955508782047182,
+            "rmse": 0.03972386795808823,
+            "r2": 0.9857080554433472,
+            "model_path": "C:\\Users\\punith\\OneDrive\\Desktop\\hand\\cubemindai\\data\\ml\\models\\gradient_boosting.joblib"
+        }
+    }
+}

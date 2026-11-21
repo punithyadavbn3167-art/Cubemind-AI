@@ -1,0 +1,55 @@
+{
+    "model": "CubeDistanceMLP",
+    "input_features": 335,
+    "architecture": [
+        335,
+        256,
+        128,
+        1
+    ],
+    "parameters": 119041,
+    "dataset_samples": 3502,
+    "training_samples": 2451,
+    "validation_samples": 525,
+    "testing_samples": 526,
+    "best_validation_loss": 0.04554465040564537,
+    "training_strategy": {
+        "loss": "weighted_mse",
+        "class_weight_power": 0.5,
+        "class_weights": {
+            "3": 0.06109645001604814,
+            "2": 0.22310909565324344,
+            "1": 0.8068077483202829,
+            "0": 2.9089867060104253
+        },
+        "split_strategy": "stratified split for non-singleton classes; singleton classes retained in training"
+    },
+    "test_results": {
+        "mae": 0.16665174067020416,
+        "rmse": 0.21516594569204625,
+        "r2": 0.417477011680603,
+        "rounded_accuracy": 0.9790874524714829,
+        "mean_baseline": {
+            "mae": 0.14709828794002533,
+            "rmse": 0.2819329156395078
+        },
+        "per_distance": {
+            "1": {
+                "samples": 2,
+                "mae": 0.14816796779632568,
+                "rounded_accuracy": 1.0
+            },
+            "2": {
+                "samples": 37,
+                "mae": 0.28721246123313904,
+                "rounded_accuracy": 1.0
+            },
+            "3": {
+                "samples": 487,
+                "mae": 0.15756799280643463,
+                "rounded_accuracy": 0.9774127310061602
+            }
+        }
+    },
+    "random_seed": 42
+}
