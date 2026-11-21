@@ -2,14 +2,9 @@ import cv2
 import numpy as np
 
 
-# ============================================================
-# 1. PREPROCESSING
-# ============================================================
 
 def preprocess(sticker):
-    """
-    Reduce camera noise.
-    """
+  
 
     blurred = cv2.GaussianBlur(
         sticker,
@@ -50,10 +45,6 @@ def get_center_region(sticker):
     return sticker[y1:y2, x1:x2]
 
 
-# ============================================================
-# 3. CANNY EDGE DETECTION
-# ============================================================
-
 def get_edges(sticker):
     """
     Detect edges for debugging/ROI analysis.
@@ -73,9 +64,7 @@ def get_edges(sticker):
     return edges
 
 
-# ============================================================
-# 4. HSV VALUES
-# ============================================================
+
 
 def get_hsv_values(sticker):
 
@@ -114,9 +103,7 @@ def get_hsv_values(sticker):
     )
 
 
-# ============================================================
-# 5. COLOR CLASSIFICATION
-# ============================================================
+
 
 
 def classify_color(h, s, v):
@@ -178,10 +165,6 @@ def hue_distance(h1, h2):
         180 - diff
     )
 
-
-# ============================================================
-# 7. CONFIDENCE
-# ============================================================
 
 def calculate_confidence(
     h,
