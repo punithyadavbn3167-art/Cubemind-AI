@@ -1,24 +1,32 @@
-@"
+# Python cache
 __pycache__/
 *.py[cod]
+*.pyo
+
+# Virtual environments
 .venv/
 venv/
 env/
+
+# Secrets
 .env
 .env.*
 !.env.example
+
+# Development tools
 .vscode/
 .pytest_cache/
 .mypy_cache/
+
+# Logs and temporary files
 *.log
+*.tmp
+
+# OS files
 .DS_Store
 Thumbs.db
-"@ | Set-Content -Path .gitignore/sd
-/simulator/vvgbhnj
-/solver/t
-@"
+
+# Temporary project outputs
 /sd
 /simulator/vvgbhnj
 /solver/t
-"@ | Add-Content .gitignore
-
