@@ -28,7 +28,6 @@ The project combines computer vision, cube simulation, classical search, machine
 | Computer Vision | OpenCV |
 | Machine Learning | Scikit-learn, PyTorch |
 | Interface | Streamlit, HTML, CSS, JavaScript |
-| Visualization | 3D Cube Visualization, Charts |
 | Development | Git, GitHub |
 | Experimentation | CSV, JSON, Statistical Analysis |
 
