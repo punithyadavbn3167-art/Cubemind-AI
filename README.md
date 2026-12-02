@@ -77,8 +77,6 @@ Visualization and Analysis
 - Implemented cube-face image capture.
 - Organized captured face images.
 - Developed image-processing and color-recognition logic.
-- Applied CLAHE to improve image contrast.
-- Used ROI-based color sampling to improve recognition.
 - Implemented cube-state construction.
 - Added cube-state validation.
 
